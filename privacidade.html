@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade · Meu Diário</title>
+<style>
+/* VOICE: plain, trustworthy legal note in the diary's own voice
+   IDEA: the last printed page of a leather journal: the publisher's note
+   PICTURE: none needed — a well-set document, calm and readable
+   COLOUR and TYPE: ivory page, sepia ink, terracotta links; Georgia headings, system sans body
+   LAYOUT: single column, 680px, summary first */
+:root{color-scheme:light dark;--bg:#f7f0e4;--ink:#3b2a1e;--muted:#86705c;--line:#e2d4bf;--accent:#9a5530}
+@media (prefers-color-scheme:dark){:root{--bg:#1c130d;--ink:#efe3d2;--muted:#b9a58e;--line:#45372b;--accent:#d79a6a}}
+:root[data-theme=light]{--bg:#f7f0e4;--ink:#3b2a1e;--muted:#86705c;--line:#e2d4bf;--accent:#9a5530}
+:root[data-theme=dark]{--bg:#1c130d;--ink:#efe3d2;--muted:#b9a58e;--line:#45372b;--accent:#d79a6a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 64px}
+h1{font:700 clamp(30px,6vw,42px)/1.08 Georgia,"Times New Roman",serif;margin:0 0 6px;text-wrap:balance}
+h2{font:700 21px/1.25 Georgia,"Times New Roman",serif;margin:34px 0 8px}
+p,li{margin:0 0 12px}
+ul{padding-left:20px}
+a{color:var(--accent);overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:14px;margin-bottom:26px}
+.sum{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0 6px;margin-bottom:8px}
+.blank{background:color-mix(in srgb,var(--accent) 16%,transparent);padding:0 4px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de privacidade do Meu Diário</h1>
+<p class="meta">Em vigor desde 6 de dezembro de 2026 · Aplicativo para Android “Meu Diário”, de OAI Publicidade</p>
+
+<div class="sum">
+<p><b>Em resumo:</b> o seu diário fica guardado no <b>seu próprio Google Drive</b>. Nós não temos servidor, não recebemos, não vemos, não vendemos e não compartilhamos o que você escreve ou fotografa.</p>
+</div>
+
+<h2>1. Quem somos</h2>
+<p>O Meu Diário é desenvolvido por OAI Publicidade (“nós”). Para falar conosco sobre privacidade, escreva para <span class="blank">contato@oaipublicidade.com.br</span>.</p>
+
+<h2>2. Quais dados o app usa</h2>
+<ul>
+<li><b>Conteúdo do diário:</b> os textos que você escreve e as fotos que escolhe para cada dia.</li>
+<li><b>Dados da sua conta Google:</b> o seu e-mail e o seu nome, usados apenas para mostrar no app qual conta está conectada.</li>
+<li><b>Fotos da galeria:</b> o app só acessa a foto que você escolher no seletor do Android. Ele não lê o restante da sua galeria.</li>
+</ul>
+<p>O app não usa publicidade, não usa ferramentas de análise ou rastreamento e não coleta localização, contatos ou identificadores de publicidade.</p>
+
+<h2>3. Onde os dados ficam</h2>
+<ul>
+<li><b>No seu Google Drive</b>, numa pasta chamada “Meu Diário”, criada pelo app: um arquivo <i>diario.json</i> com os textos e um arquivo de imagem para cada foto (e uma miniatura).</li>
+<li><b>No seu celular</b>, uma cópia local para o app funcionar sem internet. Ela é apagada quando você sai da conta no app ou desinstala o aplicativo.</li>
+</ul>
+<p>Os dados viajam diretamente entre o seu celular e o Google, por conexão criptografada (HTTPS). Eles não passam por nenhum servidor nosso.</p>
+
+<h2>4. Acesso ao Google Drive</h2>
+<p>O app pede apenas a permissão <i>drive.file</i>, que dá acesso somente aos arquivos que o próprio Meu Diário cria. Ele não consegue ver, ler ou alterar nenhum outro arquivo do seu Drive.</p>
+<p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+<h2>5. PDF e backup</h2>
+<p>Quando você gera o PDF do livro ou exporta um backup, o arquivo é criado no seu celular. Ele só vai para outro lugar (uma gráfica, o WhatsApp, o e-mail) se você mesmo escolher compartilhar.</p>
+
+<h2>6. Compartilhamento com terceiros</h2>
+<p>Não vendemos, alugamos nem compartilhamos seus dados. O único serviço envolvido é o Google, que guarda os arquivos no seu Drive conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>7. Como apagar seus dados</h2>
+<ul>
+<li>Para apagar o diário: apague a pasta “Meu Diário” no seu Google Drive e esvazie a lixeira do Drive.</li>
+<li>Para tirar o acesso do app à sua conta: use “Sair desta conta” no app ou acesse <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Para apagar a cópia do celular: saia da conta no app ou desinstale o aplicativo.</li>
+</ul>
+
+<h2>8. Seus direitos (LGPD)</h2>
+<p>Pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode pedir informações sobre o tratamento dos seus dados, além de correção ou exclusão. Como o conteúdo fica na sua própria conta Google, você mesmo controla e pode apagar tudo a qualquer momento. Dúvidas: <span class="blank">contato@oaipublicidade.com.br</span>.</p>
+
+<h2>9. Crianças</h2>
+<p>O app não é direcionado a menores de 13 anos e não coleta dados de crianças de forma consciente.</p>
+
+<h2>10. Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão será publicada neste endereço com a data atualizada.</p>
+</main>
+</body>
+</html>
